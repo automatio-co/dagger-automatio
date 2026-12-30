@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "files": {
+    "cmd/automatio-dispatch/main.go": "d38ebdd2856e7333d72482afa5441217b9ee9076c8b0c5c8556b4b445e71ec5e",
+    "dagger.gen.go": "77abe2c44e55acbef265d6b0233ac1aa2416d072e0a30e001414bf2aac5bb8f6",
+    "internal/dagger/dagger.gen.go": "289560532af1c56890bcfaed8ffde8f2a9c0a28766c1e67376a80b38bed84425",
+    "internal/dagger/entrypoint/main.dang": "dae8c4ab0a3e740bfdea12ec719bc9a94fd92ff50f22da9c7ab1c11b419fab4f"
+  }
+}
